@@ -7,6 +7,9 @@ LINE_WIDTH = 2 #the width of the lines that draw the player's ship
 #player movment
 PLAYER_TURN_SPEED = 300
 PLAYER_SPEED = 200
+#player wepon
+SHOT_RADIUS = 5 
+PLAYER_SHOOT_SPEED = 500
 #Asteroid numbers
 ASTEROID_MIN_RADIUS = 20
 ASTEROID_KINDS = 3
